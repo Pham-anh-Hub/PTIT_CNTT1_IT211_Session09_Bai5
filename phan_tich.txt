@@ -1,0 +1,8 @@
+Phần 1 - Phân tích:
+
+- Text:
+    Định dạng text khiến hệ thống ELK không thể trích xuất dữ liệu,
+    dẫn đến việc không thể vẽ biểu đồ lỗi theo thời gian thực.
+- JSON:
+    Định dạng JSON --> máy tính có thể phân tích (parse) các trường dữ liệu
+        (ví dụ: level, timestamp, requestId, errorCode) thay vì log text thô.
